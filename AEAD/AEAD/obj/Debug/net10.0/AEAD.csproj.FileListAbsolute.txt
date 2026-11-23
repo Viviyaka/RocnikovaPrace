@@ -1,0 +1,15 @@
+C:\Users\Office\source\repos\AEAD\AEAD\bin\Debug\net10.0\AEAD.exe
+C:\Users\Office\source\repos\AEAD\AEAD\bin\Debug\net10.0\AEAD.deps.json
+C:\Users\Office\source\repos\AEAD\AEAD\bin\Debug\net10.0\AEAD.runtimeconfig.json
+C:\Users\Office\source\repos\AEAD\AEAD\bin\Debug\net10.0\AEAD.dll
+C:\Users\Office\source\repos\AEAD\AEAD\bin\Debug\net10.0\AEAD.pdb
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\AEAD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\AEAD.AssemblyInfoInputs.cache
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\AEAD.AssemblyInfo.cs
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\AEAD.csproj.CoreCompileInputs.cache
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\AEAD.dll
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\refint\AEAD.dll
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\AEAD.pdb
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\AEAD.genruntimeconfig.cache
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\ref\AEAD.dll
+C:\Users\Office\source\repos\AEAD\AEAD\obj\Debug\net10.0\AEAD.csproj.Up2Date
